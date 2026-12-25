@@ -321,7 +321,7 @@ class Manager:
             checks=checks,
             deps=f"<completed_dependencies>\n{chr(10).join(deps)}\n</completed_dependencies>\n" if deps else "",
             feedback=f"<history>\n{chr(10).join(feedback)}\n</history>\n" if feedback else "",
-            goal=self.project.goal, attempt=task["attempts"] + 1)
+            attempt=task["attempts"] + 1)
 
     # --- jobs -----------------------------------------------------------
     def _ensure_worktree(self, task_id: str) -> Path:

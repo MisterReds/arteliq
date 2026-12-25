@@ -80,10 +80,6 @@ TASK_CARD = """<task id="{id}">
 </acceptance_criteria>
 {checks}{deps}{feedback}</task>
 
-<goal>
-{goal}
-</goal>
-
 Attempt {attempt}. Begin."""
 
 CONTINUATION = """[continuation] The task is not finished: you ended a turn without task_submit or task_block.
